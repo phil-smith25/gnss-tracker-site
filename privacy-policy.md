@@ -1,6 +1,6 @@
 # GNSS Tracker — Privacy Policy
 
-*Effective 21 December 2026*
+*Effective 24 December 2026*
 
 GNSS Tracker does not collect, store or share your personal data. There is no account,
 no advertising, no analytics and no tracking, and the developer runs no servers that
@@ -22,6 +22,10 @@ receive data from the app.
   position to that caster, which some network services need in order to choose
   corrections for your area. The caster is operated by a third party you choose. Its own
   privacy policy applies.
+- **People you share your location with.** If you turn on the **Share Location Button** (off by
+  default) and use it, your position at that moment goes, as an Apple Maps link, only to the
+  people or apps you pick in the share sheet. Nothing is shared automatically, and it doesn't
+  keep updating.
 - **Apple Maps.** Maps, destination search and routing use Apple's MapKit. Requests go
   to Apple and are covered by Apple's privacy policy.
 
@@ -30,7 +34,7 @@ receive data from the app.
 - **Bluetooth:** used to connect to your GNSS receiver.
 - **Location (When In Use):** used only to correct the compass to true north while you
   are stopped. Your position comes from the external receiver and is not sent anywhere
-  by the app, except to your caster if you enable position sharing as described above.
+  by the app, except to your caster or to the people you choose, as described above.
 - **Local Network:** used only if you enter an NTRIP caster on your own local network.
 
 ## Children
